@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "893107757715",
+    "project_id": "zentrix-4ec80",
+    "storage_bucket": "zentrix-4ec80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:893107757715:android:9b55eaceed8f83d2472366",
+        "android_client_info": {
+          "package_name": "com.aksustudio.zentrix"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "893107757715-n343huaug4mho442lgrqq6t7jt1fqr4f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTDYo0IP4RnhoXbiU6SsrCuBzWRTdQghU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "893107757715-n343huaug4mho442lgrqq6t7jt1fqr4f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
